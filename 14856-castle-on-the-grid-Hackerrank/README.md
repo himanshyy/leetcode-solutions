@@ -1,4 +1,4 @@
-# [Castle on the Grid](https://www.hackerrank.com/challenges/castle-on-the-grid/problem)
+# [Castle on the Grid](https://www.hackerrank.com/contests/itt-trainee-2027/challenges/castle-on-the-grid/problem?isFullScreen=true)
 ## Medium
 <div class="challenge-body-html"><div class="challenge_problem_statement"><div class="msB challenge_problem_statement_body"><div class="hackdown-content"><svg style="display: none;"><defs id="MathJax_SVG_glyphs"></defs></svg><p>You are given a square grid with some cells open (<strong>.</strong>) and some blocked (<strong>X</strong>).  Your playing piece can move along any row or column until it reaches the edge of the grid or a blocked cell.  Given a grid, a start and a goal, determine the minmum number of moves to get to the goal.  </p>
 
