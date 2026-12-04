@@ -1,27 +1,21 @@
 bool isAnagram(char* s, char* t) {
-    int len1=strlen(s);
-    int len2=strlen(t);
-    int freq1[26]={0};
-    int freq2[26]={0};
+    int freq1[26]= {0};
+    int freq2[26] = {0};
 
-    if(len1!=len2){
+    if(strlen(s) != strlen(t)){
         return false;
     }
-
-    for(int i=0; s[i]!='\0';i++){
+    for(int i=0;i<strlen(s);i++)
+    {
         freq1[s[i]-'a']++;
-        }
-    for(int j=0;t[j]!='\0';j++){
-        freq2[t[j]-'a']++;
-    }    
-
-    for(int k=0;k<26;k++){
-        if(freq1[k]!=freq2[k]){
-            return false;
-        }
+        freq2[t[i]-'a']++;
     }
+    for(int i = 0;i<26;i++){
+    if(freq1[i] != freq2[i])
+    {
+        return false;
+    }}
     return true;
-    
 }
 
 // Synced seamlessly with LeetHub Pro
