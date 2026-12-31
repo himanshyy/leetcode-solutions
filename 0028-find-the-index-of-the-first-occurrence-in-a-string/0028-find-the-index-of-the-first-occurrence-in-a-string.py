@@ -5,12 +5,9 @@ class Solution(object):
         :type needle: str
         :rtype: int
         """
-        k=len(needle)
-        for right in range(len(haystack)-k+1):
-            window=haystack[right:right+k]
+        k = len(needle)
+        for right in range(len(haystack)+k+1):
+            window = haystack[right:right+k]
             if window == needle:
-                return right
-        return -1        
-
-
-        
+                return right;
+        return -1;
