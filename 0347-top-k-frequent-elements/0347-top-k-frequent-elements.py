@@ -5,20 +5,14 @@ class Solution(object):
         :type k: int
         :rtype: List[int]
         """
-        seen={}
-        count=0
+        freq={}
         output=[]
         for i in range(len(nums)):
-            if nums[i] in seen:
-                seen[nums[i]]+=1
+            if nums[i] in freq:
+                freq[nums[i]]+=1
             else:
-                seen[nums[i]]=1
-        sorted_ele = sorted(seen.keys(), key=seen.get, reverse=True)
+                freq[nums[i]]=1
+        sort = sorted(freq,key=freq.get,reverse=True)
+        return sort[:k];        
 
-        return sorted_ele[:k]            
-
-
-       
-
-        
         
