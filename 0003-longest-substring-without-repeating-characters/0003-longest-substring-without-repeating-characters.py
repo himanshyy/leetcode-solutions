@@ -14,3 +14,7 @@ class Solution(object):
             tri.append(s[right])
             max_count = max(max_count,right-left+1)
         return max_count        
+
+# Synced seamlessly with LeetHub Pro
+# Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+# Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
