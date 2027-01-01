@@ -2,20 +2,27 @@ class Solution(object):
     def isValid(self, s):
         stack = []
 
-        pairs = {
-            ')': '(',
-            '}': '{',
-            ']': '['
-        }
+        for i in range(len(s)):
 
-        for ch in s:
-            if ch in "({[":
-                stack.append(ch)
+            if s[i] == '(' or s[i] == '[' or s[i] == '{':
+                stack.append(s[i])
 
-            else:
-                if not stack or stack[-1] != pairs[ch]:
+            elif s[i] == ')':
+                if len(stack) == 0 or stack[-1] != '(':
                     return False
-
                 stack.pop()
 
-        return len(stack) == 0
+            elif s[i] == ']':
+                if len(stack) == 0 or stack[-1] != '[':
+                    return False
+                stack.pop()
+
+            elif s[i] == '}':
+                if len(stack) == 0 or stack[-1] != '{':
+                    return False
+                stack.pop()
+
+        if len(stack) == 0:
+            return True
+
+        return False
